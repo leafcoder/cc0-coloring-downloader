@@ -1,0 +1,14 @@
+# 临时产物
+coloring_downloaded/
+coloring_output/
+coloring_converted_png/
+*.docx
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# OS
+.DS_Store
